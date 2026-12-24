@@ -2,7 +2,7 @@
 
 Follow live scores, look up player stats, and see what’s coming up across eight sports. On a Windows PC, you can pin an NBA game in the corner while you browse other matchups. On your phone, you can check the score or pull up a UFC fight card right in your browser.
 
-**[Download for Windows](https://github.com/ItsJax/GameTrax/releases/latest) · [Open the mobile scoreboard](https://itsjax.github.io/GameTrax/)**
+**[Download for Windows](https://github.com/ItsJax/GameTrax/releases/latest) · [Open the mobile scoreboard](https://itsjax.github.io/GameTrax/?v=1.1.4)**
 
 ## Where you can use GameTrax
 
